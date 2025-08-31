@@ -1,0 +1,26 @@
+[
+  {
+    "id": "e8e30e79-0568-4a3b-a652-96f456db8334",
+    "title": "Learn Node.js",
+    "description": "Complete Node.js tutorial on backend development",
+    "status": "Completed"
+  },
+  {
+    "id": "a68c020f-0ca8-4bf0-bbbd-7dd97ff04240",
+    "title": "Build Task Manager App",
+    "description": "Implement CRUD operations with file persistence",
+    "status": "Completed"
+  },
+  {
+    "id": "55591f2d-4b3b-48d6-b84e-f251e0a8545a",
+    "title": "Deploy to Heroku",
+    "description": "Deploy the Task Manager app online",
+    "status": "To Do"
+  },
+  {
+    "id": "6d91b2fe-88d6-474a-96be-f3b8383a7ff1",
+    "title": "Write Documentation",
+    "description": "Create README and API docs for Task Manager",
+    "status": "Completed"
+  }
+]
